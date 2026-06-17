@@ -104,14 +104,15 @@ The application is deployed to a local Kubernetes cluster managed by Minikube us
   <img width="637" height="443" alt="Screenshot 2026-06-17 160232" src="https://github.com/user-attachments/assets/19daf4ef-6ed5-4db1-bb06-288eb93bb87a" />
 
 * GitHub Actions Workflow Results
-
-* docker image link:https://hub.docker.com/repository/docker/sidraah/flask-cicd/general
-  
+<img width="766" height="367" alt="Screenshot 2026-06-17 202420" src="https://github.com/user-attachments/assets/30daa4b8-b3ae-4ecf-afb7-5c8f509f06c7" />
+ 
 * Kubernetes Deployment Configuration
   <img width="465" height="163" alt="Screenshot 2026-06-17 161953" src="https://github.com/user-attachments/assets/daf807ac-fba0-4a3b-9a99-856e8f397c7f" />
 
 * Running Application
   <img width="829" height="199" alt="Screenshot 2026-06-17 162303" src="https://github.com/user-attachments/assets/cc924157-2aa5-4088-996d-7a6e3b62c873" />
+
+* docker image link:https://hub.docker.com/repository/docker/sidraah/flask-cicd/general
 
 ---
 
